@@ -1,2 +1,3 @@
 intialize project code with A commit
-code added by remote developer with commit c
+code added by remote developer with c
+intialize project code
